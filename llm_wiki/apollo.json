@@ -1,0 +1,719 @@
+[
+  {
+    "id": "apollo-program",
+    "title": "Apollo program",
+    "kind": "Program",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html",
+    "facts": {
+      "objective": "Apollo aimed to land people on the Moon and return them safely to Earth.",
+      "outcome": "Six crews landed on the Moon: Apollo 11, 12, 14, 15, 16, and 17.",
+      "research": "The landings returned nearly 400 kg of samples and left experiments on the surface."
+    },
+    "links": [
+      "mission-index",
+      "lunar-landings",
+      "saturn-v",
+      "command-service-module",
+      "lunar-module"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "mission-index",
+    "title": "Apollo flight directory",
+    "kind": "Program",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+    "facts": {
+      "scope": "The crewed flights Apollo 7 through Apollo 17 included Earth-orbit tests, lunar orbit, an aborted landing, and six landings.",
+      "milestones": "Apollo 8 first carried astronauts to lunar orbit. Apollo 11 achieved the first crewed landing."
+    },
+    "links": [
+      "apollo-7",
+      "apollo-8",
+      "apollo-9",
+      "apollo-10",
+      "apollo-11",
+      "apollo-12",
+      "apollo-13",
+      "apollo-14",
+      "apollo-15",
+      "apollo-16",
+      "apollo-17"
+    ],
+    "aliases": [
+      "all missions",
+      "Apollo timeline",
+      "flight index"
+    ]
+  },
+  {
+    "id": "lunar-landings",
+    "title": "Crewed lunar landings",
+    "kind": "Program",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html",
+    "facts": {
+      "sequence": "The six landing missions, in order, were Apollo 11, Apollo 12, Apollo 14, Apollo 15, Apollo 16, and Apollo 17.",
+      "scope": "Landing sites ran from the Sea of Tranquility to the Taurus–Littrow valley."
+    },
+    "links": [
+      "apollo-11",
+      "apollo-12",
+      "apollo-14",
+      "apollo-15",
+      "apollo-16",
+      "apollo-17"
+    ],
+    "aliases": [
+      "successful moon landings",
+      "landing missions"
+    ]
+  },
+  {
+    "id": "apollo-7",
+    "title": "Apollo 7",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+    "facts": {
+      "outcome": "Apollo 7 tested the command module in Earth orbit in October 1968.",
+      "crew": "The crew was Walter Schirra, Donn Eisele, and Walter Cunningham."
+    },
+    "links": [
+      "command-service-module"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "apollo-8",
+    "title": "Apollo 8",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/mission/apollo-8/",
+    "facts": {
+      "outcome": "Apollo 8 was the first crewed flight to orbit the Moon.",
+      "crew": "Frank Borman, James Lovell, and William Anders flew together in December 1968.",
+      "photograph": "William Anders photographed Earthrise from the spacecraft."
+    },
+    "links": [
+      "james-lovell",
+      "earthrise",
+      "command-service-module"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "apollo-9",
+    "title": "Apollo 9",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+    "facts": {
+      "outcome": "Apollo 9 tested the lunar module in Earth orbit in March 1969.",
+      "crew": "James McDivitt, David Scott, and Russell Schweickart were the crew."
+    },
+    "links": [
+      "lunar-module",
+      "david-scott"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "apollo-10",
+    "title": "Apollo 10",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/missions/apollo/apollo-10-mission-details/",
+    "facts": {
+      "outcome": "Apollo 10 rehearsed lunar landing operations in May 1969 without touching down.",
+      "crew": "Thomas Stafford commanded, John Young piloted the command module, and Eugene Cernan piloted the lunar module.",
+      "spacecraft": "The lunar module was named Snoopy."
+    },
+    "links": [
+      "snoopy",
+      "eugene-cernan",
+      "john-young",
+      "lunar-module",
+      "apollo-11"
+    ],
+    "aliases": [
+      "landing rehearsal",
+      "dress rehearsal"
+    ]
+  },
+  {
+    "id": "apollo-11",
+    "title": "Apollo 11",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+    "facts": {
+      "outcome": "Apollo 11 made the first crewed lunar landing on July 20, 1969.",
+      "crew": "Neil Armstrong and Buzz Aldrin descended to the surface while Michael Collins remained in lunar orbit.",
+      "spacecraft": "Eagle was the lunar module and Columbia was the command module."
+    },
+    "links": [
+      "sea-of-tranquility",
+      "eagle",
+      "neil-armstrong",
+      "buzz-aldrin",
+      "retroreflector"
+    ],
+    "aliases": [
+      "first moon landing"
+    ]
+  },
+  {
+    "id": "apollo-12",
+    "title": "Apollo 12",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_12a_Summary.htm",
+    "facts": {
+      "outcome": "Apollo 12 achieved a precision landing in the Ocean of Storms on November 19, 1969.",
+      "crew": "Charles Conrad and Alan Bean went to the surface, and Richard Gordon stayed in lunar orbit.",
+      "objective": "The crew recovered components from the robotic Surveyor 3 lander."
+    },
+    "links": [
+      "ocean-of-storms",
+      "surveyor-3",
+      "alsep"
+    ],
+    "aliases": [
+      "precision landing"
+    ]
+  },
+  {
+    "id": "apollo-13",
+    "title": "Apollo 13",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/mission/apollo-13/",
+    "facts": {
+      "outcome": "Apollo 13 aborted its planned landing after a service-module oxygen tank exploded on the way to the Moon.",
+      "crew": "James Lovell, Jack Swigert, and Fred Haise returned safely to Earth in April 1970.",
+      "spacecraft": "The crew used its lunar module, Aquarius, as a lifeboat."
+    },
+    "links": [
+      "aquarius",
+      "oxygen-tank-failure",
+      "james-lovell",
+      "fra-mauro",
+      "command-service-module"
+    ],
+    "aliases": [
+      "aborted landing",
+      "Apollo 13 rescue"
+    ]
+  },
+  {
+    "id": "apollo-14",
+    "title": "Apollo 14",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "outcome": "Apollo 14 landed at Fra Mauro on February 5, 1971, after the site had been assigned to Apollo 13.",
+      "crew": "Alan Shepard and Edgar Mitchell explored the surface, and Stuart Roosa stayed in lunar orbit.",
+      "equipment": "The crew used a two-wheeled equipment carrier called the Modular Equipment Transporter."
+    },
+    "links": [
+      "fra-mauro",
+      "modular-equipment-transporter",
+      "alsep",
+      "retroreflector"
+    ],
+    "aliases": [
+      "Fra Mauro landing"
+    ]
+  },
+  {
+    "id": "apollo-15",
+    "title": "Apollo 15",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/missions/apollo/apollo-15-mission-details/",
+    "facts": {
+      "outcome": "Apollo 15 landed at Hadley–Apennine on July 30, 1971.",
+      "crew": "David Scott and James Irwin explored the surface while Alfred Worden operated in lunar orbit.",
+      "equipment": "Apollo 15 was the first mission to use a Lunar Roving Vehicle on the Moon."
+    },
+    "links": [
+      "hadley-apennine",
+      "lunar-roving-vehicle",
+      "david-scott",
+      "alsep",
+      "retroreflector"
+    ],
+    "aliases": [
+      "first lunar rover"
+    ]
+  },
+  {
+    "id": "apollo-16",
+    "title": "Apollo 16",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/mission/apollo-16/",
+    "facts": {
+      "outcome": "Apollo 16 landed in the Descartes Highlands on April 20, 1972.",
+      "crew": "John Young and Charles Duke went to the surface, and Ken Mattingly stayed in lunar orbit.",
+      "equipment": "The crew used a Lunar Roving Vehicle for geological fieldwork."
+    },
+    "links": [
+      "descartes-highlands",
+      "lunar-roving-vehicle",
+      "john-young",
+      "alsep"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "apollo-17",
+    "title": "Apollo 17",
+    "kind": "Mission",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "outcome": "Apollo 17 landed at Taurus–Littrow on December 11, 1972, on the last Apollo lunar landing mission.",
+      "crew": "Eugene Cernan commanded, Harrison Schmitt piloted the lunar module, and Ronald Evans piloted the command module.",
+      "equipment": "Cernan and Schmitt used a Lunar Roving Vehicle during three surface excursions."
+    },
+    "links": [
+      "taurus-littrow",
+      "lunar-roving-vehicle",
+      "eugene-cernan",
+      "harrison-schmitt",
+      "alsep"
+    ],
+    "aliases": [
+      "final Apollo landing",
+      "last moon landing"
+    ]
+  },
+  {
+    "id": "sea-of-tranquility",
+    "title": "Sea of Tranquility",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "Apollo 11 landed in Mare Tranquillitatis, also called the Sea of Tranquility."
+    },
+    "links": [
+      "apollo-11"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ocean-of-storms",
+    "title": "Ocean of Storms",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "Apollo 12 landed in Oceanus Procellarum, the Ocean of Storms, near Surveyor 3."
+    },
+    "links": [
+      "apollo-12"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "fra-mauro",
+    "title": "Fra Mauro",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "Fra Mauro was the planned landing area for Apollo 13 and the landing area of Apollo 14."
+    },
+    "links": [
+      "apollo-14",
+      "apollo-13"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "hadley-apennine",
+    "title": "Hadley–Apennine",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "Apollo 15 landed next to Hadley Rille near the lunar Apennine mountains."
+    },
+    "links": [
+      "apollo-15"
+    ],
+    "aliases": [
+      "Hadley Rille"
+    ]
+  },
+  {
+    "id": "descartes-highlands",
+    "title": "Descartes Highlands",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "Apollo 16 explored the lunar highlands around Descartes."
+    },
+    "links": [
+      "apollo-16"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "taurus-littrow",
+    "title": "Taurus–Littrow",
+    "kind": "Landing site",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "location": "The Taurus–Littrow valley was the landing site of Apollo 17."
+    },
+    "links": [
+      "apollo-17"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "lunar-roving-vehicle",
+    "title": "Lunar Roving Vehicle",
+    "kind": "Technology",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_lrv.html",
+    "facts": {
+      "missions": "Apollo 15, Apollo 16, and Apollo 17 carried the battery-powered Lunar Roving Vehicle.",
+      "purpose": "The rover let astronauts travel farther from the lunar module and carry tools and samples.",
+      "distance": "The Apollo 16 rover covered 26.7 km over the mission."
+    },
+    "links": [
+      "apollo-15",
+      "apollo-16",
+      "apollo-17",
+      "modular-equipment-transporter"
+    ],
+    "aliases": [
+      "LRV",
+      "moon buggy",
+      "lunar rover"
+    ]
+  },
+  {
+    "id": "modular-equipment-transporter",
+    "title": "Modular Equipment Transporter",
+    "kind": "Technology",
+    "url": "https://www.nasa.gov/history/50-years-ago-apollo-14-and-15-preparations/",
+    "facts": {
+      "purpose": "Apollo 14 used a two-wheeled handcart to move equipment and samples.",
+      "design": "The astronauts pulled the cart on foot."
+    },
+    "links": [
+      "apollo-14",
+      "lunar-roving-vehicle"
+    ],
+    "aliases": [
+      "MET",
+      "handcart"
+    ]
+  },
+  {
+    "id": "lunar-module",
+    "title": "Lunar module",
+    "kind": "Technology",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html",
+    "facts": {
+      "purpose": "The lunar module carried astronauts from lunar orbit to the surface and back to lunar orbit.",
+      "crew": "On landing missions two astronauts descended while the command module pilot remained in orbit."
+    },
+    "links": [
+      "apollo-9",
+      "apollo-10",
+      "eagle",
+      "aquarius",
+      "command-service-module",
+      "snoopy"
+    ],
+    "aliases": [
+      "LM",
+      "lunar lander"
+    ]
+  },
+  {
+    "id": "command-service-module",
+    "title": "Command and service module",
+    "kind": "Technology",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html",
+    "facts": {
+      "design": "The command module housed the crew. The service module supplied propulsion and spacecraft services.",
+      "role": "The command module returned the astronauts through Earth's atmosphere."
+    },
+    "links": [
+      "apollo-7",
+      "apollo-8",
+      "apollo-13",
+      "lunar-module"
+    ],
+    "aliases": [
+      "CSM",
+      "command module",
+      "service module"
+    ]
+  },
+  {
+    "id": "saturn-v",
+    "title": "Saturn V",
+    "kind": "Technology",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-saturn-v/",
+    "facts": {
+      "design": "The Saturn V was a three-stage launch vehicle used for Apollo lunar flights.",
+      "role": "It provided the thrust to put Apollo into Earth orbit and send the spacecraft on its translunar trajectory."
+    },
+    "links": [
+      "apollo-program",
+      "apollo-8",
+      "apollo-11",
+      "apollo-17"
+    ],
+    "aliases": [
+      "Saturn 5",
+      "Moon rocket"
+    ]
+  },
+  {
+    "id": "eagle",
+    "title": "Eagle",
+    "kind": "Spacecraft",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apolloloc.html",
+    "facts": {
+      "identity": "Eagle was the lunar module used for Apollo 11.",
+      "role": "Neil Armstrong and Buzz Aldrin rode Eagle to the Moon's surface."
+    },
+    "links": [
+      "apollo-11",
+      "lunar-module",
+      "sea-of-tranquility"
+    ],
+    "aliases": [
+      "LM-5"
+    ]
+  },
+  {
+    "id": "snoopy",
+    "title": "Snoopy",
+    "kind": "Spacecraft",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apolloloc.html",
+    "facts": {
+      "identity": "Snoopy was the Apollo 10 lunar module.",
+      "role": "It flew the low-altitude rehearsal for a lunar landing while Charlie Brown remained in lunar orbit."
+    },
+    "links": [
+      "apollo-10",
+      "lunar-module",
+      "eugene-cernan"
+    ],
+    "aliases": [
+      "LM-4"
+    ]
+  },
+  {
+    "id": "aquarius",
+    "title": "Aquarius",
+    "kind": "Spacecraft",
+    "url": "https://www.nasa.gov/mission/apollo-13/",
+    "facts": {
+      "identity": "Aquarius was the Apollo 13 lunar module.",
+      "role": "After the oxygen tank explosion, the crew relied on Aquarius for power, water, and air on the journey home."
+    },
+    "links": [
+      "apollo-13",
+      "oxygen-tank-failure",
+      "lunar-module"
+    ],
+    "aliases": [
+      "lifeboat",
+      "LM-7"
+    ]
+  },
+  {
+    "id": "oxygen-tank-failure",
+    "title": "Apollo 13 oxygen tank failure",
+    "kind": "Event",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "cause": "An oxygen tank in the service module exploded during Apollo 13's outbound journey.",
+      "consequence": "The failure forced the crew to abandon the Moon landing and use Aquarius as a lifeboat."
+    },
+    "links": [
+      "apollo-13",
+      "aquarius"
+    ],
+    "aliases": [
+      "explosion",
+      "oxygen tank",
+      "service module failure"
+    ]
+  },
+  {
+    "id": "surveyor-3",
+    "title": "Surveyor 3",
+    "kind": "Spacecraft",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_12a_Summary.htm",
+    "facts": {
+      "mission": "Surveyor 3 was an uncrewed spacecraft that landed in the Ocean of Storms in April 1967.",
+      "recovery": "Apollo 12's astronauts walked to Surveyor 3 and returned parts of it to Earth."
+    },
+    "links": [
+      "apollo-12",
+      "ocean-of-storms"
+    ],
+    "aliases": [
+      "Surveyor III",
+      "robotic lander"
+    ]
+  },
+  {
+    "id": "earthrise",
+    "title": "Earthrise",
+    "kind": "Event",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "event": "William Anders took the Earthrise photograph from Apollo 8 while the spacecraft orbited the Moon.",
+      "subject": "The image shows Earth above the lunar horizon."
+    },
+    "links": [
+      "apollo-8"
+    ],
+    "aliases": [
+      "Earthrise photograph"
+    ]
+  },
+  {
+    "id": "alsep",
+    "title": "Apollo Lunar Surface Experiments Package",
+    "kind": "Experiment",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-31_ALSEP_Arrays_and_Status.htm",
+    "facts": {
+      "purpose": "ALSEP was a suite of instruments for measurements such as seismic activity and heat flow.",
+      "deployment": "Apollo 12, 14, 15, 16, and 17 deployed full ALSEP stations. Apollo 11 carried a smaller early package."
+    },
+    "links": [
+      "apollo-11",
+      "apollo-12",
+      "apollo-14",
+      "apollo-15",
+      "apollo-16",
+      "apollo-17",
+      "retroreflector"
+    ],
+    "aliases": [
+      "ALSEP",
+      "lunar instruments",
+      "surface experiments"
+    ]
+  },
+  {
+    "id": "retroreflector",
+    "title": "Laser ranging retroreflector",
+    "kind": "Experiment",
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/12/nasa-usg-lunar-historic-sites-reva.pdf",
+    "facts": {
+      "deployment": "Apollo 11, Apollo 14, and Apollo 15 installed laser ranging retroreflectors.",
+      "purpose": "A retroreflector returns laser light toward its source, allowing Earth stations to measure the Earth–Moon distance."
+    },
+    "links": [
+      "apollo-11",
+      "apollo-14",
+      "apollo-15",
+      "alsep"
+    ],
+    "aliases": [
+      "laser ranging",
+      "lunar reflector"
+    ]
+  },
+  {
+    "id": "eugene-cernan",
+    "title": "Eugene Cernan",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "Eugene Cernan piloted the lunar module on Apollo 10 and commanded Apollo 17."
+    },
+    "links": [
+      "apollo-10",
+      "apollo-17"
+    ],
+    "aliases": [
+      "Gene Cernan"
+    ]
+  },
+  {
+    "id": "john-young",
+    "title": "John Young",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "John Young was Apollo 10's command module pilot and Apollo 16's commander."
+    },
+    "links": [
+      "apollo-10",
+      "apollo-16"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "james-lovell",
+    "title": "James Lovell",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "James Lovell flew on Apollo 8 and commanded Apollo 13."
+    },
+    "links": [
+      "apollo-8",
+      "apollo-13"
+    ],
+    "aliases": [
+      "Jim Lovell"
+    ]
+  },
+  {
+    "id": "david-scott",
+    "title": "David Scott",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "David Scott flew on Apollo 9 and commanded Apollo 15."
+    },
+    "links": [
+      "apollo-9",
+      "apollo-15"
+    ],
+    "aliases": [
+      "Dave Scott"
+    ]
+  },
+  {
+    "id": "harrison-schmitt",
+    "title": "Harrison Schmitt",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "Geologist Harrison Schmitt was the Apollo 17 lunar module pilot and the first scientist-astronaut to reach the Moon."
+    },
+    "links": [
+      "apollo-17"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "neil-armstrong",
+    "title": "Neil Armstrong",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "Neil Armstrong commanded Apollo 11 and became the first person to walk on the Moon."
+    },
+    "links": [
+      "apollo-11"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "buzz-aldrin",
+    "title": "Buzz Aldrin",
+    "kind": "Person",
+    "url": "https://www.nasa.gov/specials/apollo50th/missions.html",
+    "facts": {
+      "service": "Buzz Aldrin piloted Apollo 11's lunar module and walked on the Moon with Neil Armstrong."
+    },
+    "links": [
+      "apollo-11"
+    ],
+    "aliases": []
+  }
+]

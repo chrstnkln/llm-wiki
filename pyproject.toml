@@ -1,0 +1,9 @@
+[project]
+name = "apollo-llm-wiki"
+version = "0.1.0"
+description = "An inspectable implementation of retrieval as reasoning"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false

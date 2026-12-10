@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>LLM Wiki · Apollo Program</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" data-view="query">LLM Wiki</a>
+      <nav aria-label="Workspace">
+        <button class="nav-item active" data-view="query" aria-current="page">Query</button>
+        <button class="nav-item" data-view="wiki">Wiki</button>
+        <button class="nav-item" data-view="compile">Import</button>
+        <button class="nav-item" data-view="errors">Error Book</button>
+      </nav>
+      <span id="model-label" class="model-label" hidden></span>
+    </div>
+  </header>
+
+  <main>
+    <aside id="setup" class="setup" hidden>
+      <strong>OpenAI setup required</strong>
+      <p>Set <code>OPENAI_API_KEY</code> in <code>.env</code>, then start the app with <code>uv run --env-file .env python -m llm_wiki serve</code>.</p>
+    </aside>
+
+    <section id="view-query" class="view">
+      <header class="view-heading">
+        <p id="corpus" class="context">Apollo program</p>
+        <h1>Ask the wiki</h1>
+      </header>
+
+      <form id="query-form" class="query-form panel">
+        <label for="question">Question</label>
+        <textarea id="question" rows="2" maxlength="500" required placeholder="Ask a question about the Apollo program"></textarea>
+        <div class="form-actions">
+          <select id="example" aria-label="Multi-hop example questions"><option value="">Multi-hop examples</option></select>
+          <button type="submit" id="run" class="primary" disabled>Run query</button>
+        </div>
+      </form>
+
+      <div class="result-grid">
+        <section class="panel answer-panel" aria-labelledby="answer-title">
+          <header class="panel-heading">
+            <h2 id="answer-title">Answer</h2>
+            <span id="evidence-count" class="panel-meta"></span>
+          </header>
+          <div id="answer" class="answer-content" aria-live="polite">
+            <p class="placeholder">Citations open the wiki pages used to answer.</p>
+          </div>
+        </section>
+
+        <section class="panel trace-panel" aria-labelledby="trace-title">
+          <header class="panel-heading">
+            <h2 id="trace-title">Execution trace</h2>
+            <span id="elapsed" class="panel-meta mono"></span>
+          </header>
+          <div id="run-metrics" class="run-metrics" hidden>
+            <span id="call-count"></span><span id="model-count"></span><span id="token-count" hidden></span>
+          </div>
+          <p id="trace-status" class="trace-status" aria-live="polite">Searches, page reads, and evidence checks appear here.</p>
+          <ol id="trace" class="trace-list" aria-label="Retrieval events"></ol>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-wiki" class="view" hidden>
+      <header class="view-heading">
+        <p class="context">Apollo program</p>
+        <h1>Wiki directory</h1>
+      </header>
+      <div class="panel">
+        <div class="directory-controls">
+          <input id="wiki-search" type="search" placeholder="Search pages, aliases, and facts" aria-label="Search wiki">
+          <select id="category" aria-label="Page category"><option value="">All categories</option></select>
+        </div>
+        <div id="directory"></div>
+      </div>
+    </section>
+
+    <section id="view-compile" class="view" hidden>
+      <header class="view-heading"><h1>Import a source</h1></header>
+      <div class="result-grid">
+        <form id="compile-form" class="panel">
+          <header class="panel-heading"><h2>Source document</h2><button id="sample" type="button" class="secondary">Load example</button></header>
+          <div class="form-fields">
+            <label for="doc-title">Title</label>
+            <input id="doc-title" maxlength="120" required>
+            <label for="doc-text">Source text</label>
+            <textarea id="doc-text" rows="9" maxlength="20000" minlength="25" placeholder="Paste plain text or Markdown. Use [[page-id]] for explicit links." required></textarea>
+            <button id="import" type="submit" class="primary" disabled>Compile document</button>
+          </div>
+        </form>
+        <section class="panel trace-panel">
+          <header class="panel-heading"><h2>Compilation trace</h2></header>
+          <p id="compile-status" class="trace-status" aria-live="polite">Page selection, proposed edits, and repairs appear here.</p>
+          <ol id="compile-trace" class="trace-list"></ol>
+        </section>
+      </div>
+    </section>
+
+    <section id="view-errors" class="view" hidden>
+      <header class="view-heading"><h1>Error Book</h1></header>
+      <div id="error-records" class="panel"></div>
+    </section>
+  </main>
+
+  <dialog id="page-dialog" aria-label="Wiki page">
+    <header class="panel-heading dialog-header"><span>Wiki page</span><button type="button" id="close-page" class="secondary">Close</button></header>
+    <div id="page-content"></div>
+  </dialog>
+  <noscript>Enable JavaScript to view the wiki and run queries.</noscript>
+</body>
+</html>
